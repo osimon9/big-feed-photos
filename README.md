@@ -2,6 +2,8 @@
 
 A small Firefox extension for Instagram™ on the desktop: click a photo in your feed to see it large, without opening the profile first.
 
+![A small feed photo on the left, the same photo filling the window after one click on the right](images/screenshot.png)
+
 ## Usage
 
 - **Click** a feed photo to open it, in the largest size the feed provides.
