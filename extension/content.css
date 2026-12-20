@@ -1,0 +1,40 @@
+#bfp-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.88);
+  cursor: zoom-out;
+}
+#bfp-dialog::backdrop { background: transparent; }
+#bfp-dialog .bfp-photo {
+  position: absolute;
+  inset: 2vh 2vw;
+  width: 96vw;
+  height: 96vh;
+  object-fit: contain;
+}
+#bfp-dialog button {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(40, 40, 40, 0.75);
+  color: #fff;
+  font: 26px/44px system-ui, sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+#bfp-dialog button:hover { background: rgba(90, 90, 90, 0.9); }
+#bfp-dialog button[hidden] { display: none; }
+#bfp-dialog .bfp-close { top: 16px; right: 16px; }
+#bfp-dialog .bfp-prev { left: 16px; top: calc(50% - 22px); }
+#bfp-dialog .bfp-next { right: 16px; top: calc(50% - 22px); }
