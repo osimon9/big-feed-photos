@@ -1,0 +1,7 @@
+{
+  "name": { "message": "Big Feed Photos" },
+  "description": { "message": "Zeigt Fotos im Instagram-Feed beim Anklicken groß an. Inoffiziell, keine Verbindung zu Meta." },
+  "previous": { "message": "Vorheriges Foto" },
+  "next": { "message": "Nächstes Foto" },
+  "close": { "message": "Schließen" }
+}
