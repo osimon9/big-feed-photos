@@ -1,0 +1,7 @@
+{
+  "name": { "message": "Big Feed Photos" },
+  "description": { "message": "Click a photo in your Instagram feed to see it large. Unofficial, not affiliated with Meta." },
+  "previous": { "message": "Previous photo" },
+  "next": { "message": "Next photo" },
+  "close": { "message": "Close" }
+}
